@@ -121,9 +121,11 @@ Python
 
 ## 7. Related Repositories & Ecosystem
 
-IntegrationGranular & Solid Tribology Modeling: Abhishek1033ubuntu/ultra-high-rpm-granular-tribology
-Subatomic & Solid-State Material Discovery: Abhishek1033ubuntu/subatomic-materials-suite
-Predictive Causal Deviation & Maintenance Framework: Abhishek1033ubuntu/project-nest
+# Integration
+
+Granular & Solid Tribology Modeling: Abhishek1033ubuntu/ultra-high-rpm-granular-tribology  
+Subatomic & Solid-State Material Discovery: Abhishek1033ubuntu/subatomic-materials-suite  
+Predictive Causal Deviation & Maintenance Framework: Abhishek1033ubuntu/project-nest  
 
 ---
 
