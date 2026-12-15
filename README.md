@@ -106,8 +106,9 @@ You can clone this repository directly inside any Google Colab notebook and exec
 ```
 Python
 # Paste into a Google Colab cell to clone and run the complete verification suite
-!git clone [https://github.com/Abhishek1033ubuntu/](https://github.com/Abhishek1033ubuntu/)<YOUR_REPO_SLUG>.git
-%cd <YOUR_REPO_SLUG>
+
+!git clone https://github.com/Abhishek1033ubuntu/sic-gan-cnc-emi-2soc-mitigation.git
+%cd sic-gan-cnc-emi-2soc-mitigation
 
 !python simulations/stage1_broadband_edge_coupling.py
 !python simulations/stage2_mode_decoupled_damping.py
