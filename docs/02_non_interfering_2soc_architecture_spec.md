@@ -75,3 +75,4 @@ Critical safety thresholds are etched into SoC-SenseControl ROM to prevent malic
 | ROM_WATCHDOG_TIMEOUT                   | 50.0 μs                         |
 | ROM_DRIFT_DECEL_LIMIT                  | 1.15 (Predictive index)         |
 +----------------------------------------+---------------------------------+
+```
