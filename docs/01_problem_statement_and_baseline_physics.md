@@ -19,7 +19,7 @@ While conventional IGBT drives switch at dV/dt ≈ 5–10 V/ns with an 8 kHz car
 At these nanosecond edge speeds, high-frequency spectral content extends far into the VHF band (f<sub>knee</sub> ≈ 35.0–43.7 MHz, with harmonics past 100 MHz). Unavoidable parasitic capacitances that were effectively open circuits under IGBT switching now act as low-impedance displacement current paths (I = C · dV/dt), introducing severe failure modes.
 
 <p align="center">
-  <img src="../images/stage1_baseline_physics.jpg" alt="Stage 1 Baseline Physics" width="850">
+  <img src="figures/stage1_baseline_physics.jpg" alt="Stage 1 Baseline Physics Model" width="850">
 </p>
 
 ---
