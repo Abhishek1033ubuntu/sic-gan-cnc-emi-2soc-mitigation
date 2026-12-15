@@ -14,7 +14,7 @@
 [![Domain](https://img.shields.io/badge/Domain-Aviation%20CNC%20%7C%20SiC%2FGaN%20%7C%202--SoC-0B3D91)](#)
 [![Standards](https://img.shields.io/badge/Standards-IEC%2060034--18--41%20%7C%20IEC%2061800--3%20%7C%20CISPR%2011-2E7D32)](#)
 [![Verification](https://img.shields.io/badge/Verification%20Suite-7%2F7%20Boundary%20%26%20Stress%20PASS-brightgreen)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)  
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25237276-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25237276)  
 
 ---
