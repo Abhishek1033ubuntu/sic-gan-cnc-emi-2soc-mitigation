@@ -46,12 +46,18 @@ This architecture addresses technical failure mechanisms governed by internation
 Rather than applying an ad-hoc filter patch, this study progressed through a structured, stage-gated systems-engineering workflow:
 
 1. **Stage 0 — First-Principles Decomposition & Gate Criteria:** Established quantitative pass/fail gates for knee frequency (`f<sub>knee</sub>`), step overshoot (`≤ 25%`), peak bearing voltage (`≤ 2.0 V` nominal / `3.0 V` hard trip), isolated sensing noise (`≤ 500 μV`), and predictive escalation lead time before writing system code.
-2. **Stage 1 — Broadband `8–10 ns` PWM Edge & Parasitic Coupling Baseline:** Modeled direct `80 V/ns` and `100 V/ns` edges on an `800 V` bus, proving that while total moved charge per edge (`Q = C · V = 1.20 μC` at `1.5 nF`) remains constant, compressing transition time from `10 ns` to `8 ns` raises peak CM current by `25%` (`120 A → 150 A`) and increases VHF spectral energy (`35–43.7 MHz` knee).
+2. **Stage 1 — Broadband `8–10 ns` PWM Edge & Parasitic Coupling Baseline:** Modeled direct `80 V/ns` and `100 V/ns` edges on an `800 V` bus, proving that while total moved charge per edge (`Q = C · V = 1.20 μC` at `1.5 nF`) remains constant, compressing transition time from `10 ns` to `8 ns` raises peak CM current by `25%` (`120 A → 150 A`) and increases VHF spectral energy (`35–43.7 MHz` knee). 
 3. **Stage 2 — Mode-Decoupled Impedance Balancing & Passive Damping:** Evaluated undamped (`R = 1.5 Ω`, `ζ = 0.011`, `Q = 44.44`, `96.5%` overshoot) vs. balanced optimum (`R = 65 Ω` near `Z<sub>0</sub> = 66.7 Ω`, `ζ = 0.488`, `Q = 1.03`, `17.3%` overshoot) vs. critical/overdamped passive damping (`R<sub>crit</sub> = 2Z<sub>0</sub> = 133.3 Ω`, `0%` overshoot) at `f<sub>0</sub> = 13.26 MHz`, confirming frequency-selective passive damping eliminates high-`Q` ringing with `< 0.1%` converter power overhead.
 4. **Stage 3 — Voltage-Limited Capacitive Divider & Conductive Solid-Lubricant Bleed-Off:** Replaced insulating grease (`100 kΩ`, `τ = 12,000 ns`, `V<sub>bearing,pk</sub> = 25.81 V`) with a thermally and electrically conductive micro-nano solid lubricant (`2.0 Ω`, `τ = 0.24 ns`, `V<sub>bearing,pk</sub> = 0.64–0.80 V`, `P<sub>avg</sub> = 0.205–0.256 mW`), integrating material-discovery principles from [`subatomic-materials-suite`](https://github.com/Abhishek1033ubuntu/subatomic-materials-suite) and [`ultra-high-rpm-granular-tribology`](https://github.com/Abhishek1033ubuntu/ultra-high-rpm-granular-tribology).
 5. **Stage 4 — Non-Interfering Multi-SoC Partitioning & Galvanic Isolation:** Separated high-voltage switching electronics from precision sensing across two physically partitioned chips (`SoC-Power` and `SoC-SenseControl`) with `3 nH` local reference inductance and `80 dB` CMTI/CMRR isolation, cutting encoder ground-bounce noise from `2.50 V` (shared `50 nH` ground) down to `9.60–15.00 μV`.
 6. **Stage 5 — ROM Guardrails, Industrial Automation Interface & `Project N.E.S.T.` Predictive Control:** Added immutable boot/safety bounds in ROM, programmable operational warning thresholds for PLC/CNC fieldbus integration, and a multi-sensor predictive deviation score inspired by [`project-nest`](https://github.com/Abhishek1033ubuntu/project-nest) to trigger `DEGRADED_WARN` and `CONTROLLED_DECEL` ahead of hard faults.
 7. **Stage 6 — Full Boundary, Fault-Injection & Stress Verification:** Validated 7 deterministic test scenarios (nominal, near-warning boundary, pre-hard-trip boundary, hard bearing trip, rigorous stress at `880 V / 100 V/ns / +20% L-C`, encoder drop injection, and inter-SoC watchdog timeout) with **7/7 PASS** confirmation.
+
+---
+
+![Stage 1 Baseline Physics](docs/figures/stage1_baseline_physics.jpg)
+![Stage 2 Mitigation Architecture](docs/figures/stage2_mitigation_architecture.jpg)
+![Stage 3 2-SoC Architecture](docs/figures/stage3_2soc_architecture.jpg)
 
 ---
 
