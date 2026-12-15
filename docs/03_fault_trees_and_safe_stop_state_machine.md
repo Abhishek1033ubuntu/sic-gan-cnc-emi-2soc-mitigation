@@ -52,7 +52,10 @@ The SoC-SenseControl state machine controls the system transition across four de
                  |         FAST_SAFE_GATE         |
                  |  (Sub-μs hardware gate clamp)  |
                  +--------------------------------+
-State Definitions
+```
+
+## State Definitions
+
 NORMAL_RUN: Spindle and axes operate at full performance. Bearing voltage ≤ 0.8 V, sense noise ≤ 10 μV, drift score < 0.65.
 
 DEGRADED_WARN: Early predictive warning triggered by solid-lubricant degradation or temperature drift. Drive alerts the CNC supervisor while finishing the active cutting pass or derating speed.
@@ -61,7 +64,10 @@ CONTROLLED_DECEL: Triggered by high shaft voltage (≥ 3.0 V) or encoder fault. 
 
 FAST_SAFE_GATE: Sub-microsecond hardware shutdown triggered by desaturation, overcurrent, or watchdog loss. SoC-Power disables all gates locally.
 
-3. Project N.E.S.T. Predictive Deviation Engine
+---
+
+## 3. Project N.E.S.T. Predictive Deviation Engine
+
 The predictive engine continuously evaluates multi-sensor drift:
 
 Score = 0.35 · (V_bearing / V_warn) + 0.25 · (T_bearing / T_warn) + 0.15 · (Noise / Noise_max) + 0.25 · (R_contact / R_nominal)
