@@ -1,0 +1,33 @@
+```yaml
+cff-version: 1.2.0
+message: "If you use this architecture, documentation, or simulation suite, please cite it using the following metadata."
+title: "Broadband Common-Mode EMI, Conductive Tribological Bleed-Off & Non-Interfering 2-SoC Predictive Control Architecture for Aviation CNC SiC/GaN Drives"
+type: software
+version: "1.0.0"
+date-released: "2026-12-15"
+abstract: >-
+  Open-science engineering architecture and Google Colab Python verification suite
+  for mitigating broadband common-mode EMI, bearing EDM fluting, and ground-loop
+  feedback noise in 800 V SiC/GaN aviation CNC drives via mode-decoupled damping,
+  conductive solid lubrication, non-interfering 2-SoC partitioning, ROM safety
+  bounds, and Project N.E.S.T.-inspired predictive deviation control.
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+repository-code: "https://github.com/Abhishek1033ubuntu/sic-gan-cnc-emi-2soc-mitigation"
+url: "https://github.com/Abhishek1033ubuntu/sic-gan-cnc-emi-2soc-mitigation"
+license: MIT
+keywords:
+  - aviation-cnc
+  - sic-gan
+  - power-electronics
+  - emi-mitigation
+  - bearing-edm
+  - 2-soc
+  - galvanic-isolation
+  - tribology
+  - predictive-maintenance
+  - project-nest
+  - google-colab
+  - python
