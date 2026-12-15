@@ -134,14 +134,26 @@ This proof-of-concept architecture and simulation suite were developed through h
 ## Repository Structure
 
 ```
-sic-gan-cnc-emi-2soc-mitigation/
-├── README.md
-├── References.md
-└── simulations/
-    ├── stage1_broadband_edge_coupling.py
-    ├── stage2_mode_decoupled_damping.py
-    ├── stage3_4_tribology_2soc_isolation.py
-    └── stage5_combined_2soc_rom_nest_verification.py
+aviation-cnc-sic-gan-emi-2soc-mitigation/
+├── README.md                                              # Comprehensive project overview, badges, architecture & Colab runner
+├── References.md                                          # IEC/CISPR standards, author prior repos & IP withholding notice
+├── LICENSE                                                # MIT / Open-Science attribution license (Copyright (c) 2026 Abhishek Singh)
+├── requirements.txt                                       # Exact Python dependencies (numpy, scipy, matplotlib)
+├── docs/
+│   ├── 01_problem_statement_and_baseline_physics.md       # 800 V / 80-100 V/ns parasitic coupling & failure analysis
+│   ├── 02_non_interfering_2soc_architecture_spec.md       # SoC-Power vs. SoC-SenseControl partitioning, isolation & ROM map
+│   └── 03_fault_trees_and_safe_stop_state_machine.md      # NORMAL -> WARN -> DECEL -> FAST_SAFE_GATE specification
+├── simulations/
+│   ├── __init__.py                                        # Package initializer for clean module imports
+│   ├── config_parameters.py                               # Centralized physical, tribological, 2-SoC & ROM constants
+│   ├── stage1_broadband_edge_coupling.py                  # Direct 80/100 V/ns edge & broadband spectral envelope model
+│   ├── stage2_mode_decoupled_damping.py                   # Mode-decoupled impedance balancing & passive damping analysis
+│   ├── stage3_tribological_charge_bleedoff.py             # Voltage-limited capacitive divider & conductive nano-lube model
+│   ├── stage4_2soc_galvanic_isolation.py                  # Shared ground bounce vs. 2-SoC isolated sensing noise model
+│   ├── stage5_combined_normal_and_stress_test.py          # Integrated 4-stage normal vs. rigorous stress suite
+│   └── stage6_2soc_rom_nest_full_verification.py          # 7-case boundary/fault-injection suite & Project N.E.S.T. drift plot
+└── notebooks/
+    └── Aviation_CNC_SiC_EMI_2SoC_Master_Colab.ipynb       # Single-click Google Colab master runner
 
 ```
 ---
