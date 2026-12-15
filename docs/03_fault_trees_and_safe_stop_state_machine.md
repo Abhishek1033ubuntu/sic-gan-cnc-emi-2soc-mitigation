@@ -11,7 +11,7 @@
 The mitigation strategy applies progressive layers from physical grounding up to SoC-level predictive algorithms:
 
 <p align="center">
-  <img src="../images/stage2_mitigation_architecture.jpg" alt="Stage 2 Mitigation Architecture" width="850">
+  <img src="figures/stage2_mitigation_architecture.jpg" alt="Stage 2 Mitigation Architecture" width="850">
 </p>
 
 1. **Mode-Decoupled Impedance Balancing:** Shunt RC/RL networks (R_damp = 65 Ω near Z_0 = 66.7 Ω) critically damp common-mode resonance at 13.26 MHz and absorb broadband energy across 35–62.5 MHz with < 0.1% power overhead.
