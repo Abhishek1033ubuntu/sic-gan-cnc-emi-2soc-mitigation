@@ -138,6 +138,16 @@ sic-gan-cnc-emi-2soc-mitigation/
     └── stage5_combined_2soc_rom_nest_verification.py
 
 ```
+---
+
+## AI Co-Development & Analytical Attribution (Google Gemini)
+
+This open-science engineering architecture and verification suite was conceived, directed, and validated by **Abhishek Singh** (Principal Investigator & Systems Architect) in structured technical collaboration with **Google Gemini AI**:
+
+* **Human Systems Direction (Abhishek Singh):** Defined the original wide-bandgap SiC/GaN aviation CNC EMI & ground-loop challenge; formulated the multi-domain hypothesis coupling mode-decoupled impedance balancing with conductive micro-nano solid lubrication (`ultra-high-rpm-granular-tribology` & `subatomic-materials-suite`); established the non-interfering two-chip partitioning rule (`SoC-Power` vs. `SoC-SenseControl`); specified immutable ROM safety bounds and industrial automation programmability; and integrated predictive drift anticipation (`project-nest`).
+* **AI Analytical & Simulation Support (Google Gemini):** Provided first-principles physical boundary verification (`f<sub>knee</sub>`, characteristic impedance `Z<sub>0</sub>`, critical damping `R<sub>crit</sub>`, and voltage-limited capacitive shaft divider modeling), diagnosed and corrected numerical/API edge cases during iterative testing, synthesized the modular Python/SciPy verification scripts for Google Colab, and structured the 7-case normal, boundary, fault-injection, and rigorous stress verification suite.
+
+---
 
 ## ⚡ Support
 
