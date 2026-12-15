@@ -1,4 +1,3 @@
-```yaml
 cff-version: 1.2.0
 message: "If you use this architecture, documentation, or simulation suite, please cite it using the following metadata."
 title: "Broadband Common-Mode EMI, Conductive Tribological Bleed-Off & Non-Interfering 2-SoC Predictive Control Architecture for Aviation CNC SiC/GaN Drives"
