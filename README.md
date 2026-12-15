@@ -1,15 +1,21 @@
-# Broadband Common-Mode EMI, Tribological Charge Bleed-Off & Non-Interfering 2-SoC Predictive Control Architecture for Aviation CNC SiC/GaN Drives
+# Broadband Common-Mode EMI, Conductive Tribological Bleed-Off & Non-Interfering 2-SoC Predictive Control Architecture for Aviation CNC SiC/GaN Drives
 
 **Principal Investigator & Lead Author:** Abhishek Singh | UIDAI: 9414 9122 9013   
 **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)  
 **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)  
-**Contact:** abhishek1033@gmail.com | abhishek80@outlook.com | abhishek.s@live.in  
+**Contact:** abhishek1033@gmail.com | abhishek.s@live.in  
 **Copyright:** Copyright (c) 2026 Abhishek Singh. All Rights Reserved.
 
-[![AI Co-Development](https://img.shields.io/badge/AI%20Co--Development-Google%20Gemini-blue)](https://gemini.google.com/)
-[![Simulation](https://img.shields.io/badge/Verification-Google%20Colab%20Python-orange)](https://colab.research.google.com/)
-[![Domain](https://img.shields.io/badge/Application-Aviation%20CNC%20%26%20SiC%2FGaN%20Drives-informational)](#1-executive-overview--original-problem-statement)
-
+[![Author ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
+[![AI Co-Development](https://img.shields.io/badge/AI%20Co--Development-Google%20Gemini-4285F4?logo=googlegemini&logoColor=white)](https://gemini.google.com/)
+[![Powered by Gemini](https://img.shields.io/badge/Analytical%20%26%20Code%20Support-Google%20Gemini%20AI-8E75B2?logo=google&logoColor=white)](https://gemini.google.com/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Domain](https://img.shields.io/badge/Domain-Aviation%20CNC%20%7C%20SiC%2FGaN%20%7C%202--SoC-0B3D91)](#)
+[![Standards](https://img.shields.io/badge/Standards-IEC%2060034--18--41%20%7C%20IEC%2061800--3%20%7C%20CISPR%2011-2E7D32)](#)
+[![Verification](https://img.shields.io/badge/Verification%20Suite-7%2F7%20Boundary%20%26%20Stress%20PASS-brightgreen)](#)
+[![DOI](https://img.shields.io/badge/DOI-Zenodo%20Pending%20Release-blue)](https://zenodo.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ---
 
 ## 1. Executive Overview & Original Problem Statement
