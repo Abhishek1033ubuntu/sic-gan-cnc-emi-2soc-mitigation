@@ -14,7 +14,7 @@ To eliminate high-frequency cross-coupling and ground bounce, the aviation CNC d
 2. **SoC-SenseControl (SoC-B):** Quiet precision control and telemetry domain.
 
 <p align="center">
-  <img src="../images/stage3_2soc_architecture.jpg" alt="Stage 3 2-SoC Architecture" width="850">
+  <img src="figures/stage3_2soc_architecture.jpg" alt="Stage 3 2-SoC Architecture" width="850">
 </p>
 
 ---
